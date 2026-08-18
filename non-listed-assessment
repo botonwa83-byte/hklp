@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-HK" data-title-zh="萬綠信評香港 | 非上市企業 ESG 在線填報" data-title-en="GreenRank Hong Kong | Non-listed ESG Assessment">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>萬綠信評香港 | 非上市企業 ESG 在線填報</title>
+  <meta name="description" content="非上市企業 ESG 指標在線填報。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .form-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+    .form-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px}
+    .form-card h3{margin:0 0 14px}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+    .input,.textarea,.select{
+      width:100%;border:1px solid var(--line);background:#fff;border-radius:4px;
+      padding:12px 14px;font:inherit;color:var(--ink)
+    }
+    .textarea{min-height:110px;resize:vertical}
+    .metric{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+    .metric:last-child{border-bottom:0}
+    .metric label{font-size:14px;color:var(--ink)}
+    .metric output{font-size:13px;font-weight:700;color:var(--green-dark)}
+    .range{width:100%}
+    .form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    @media(max-width:960px){.form-grid,.input-row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header><div class="shell nav"><a class="brand" href="index.html"><span class="mark" data-en="G">萬</span><span data-en="GreenRank<small>GREENRANK · HONG KONG</small>">萬綠信評<small>GREENRANK · HONG KONG</small></span></a><nav class="links"><a href="index.html">首頁</a><a href="about.html">關於</a><a href="services.html">服務</a><a href="system.html">ESG系統</a><a href="/non-listed-assessment">在線填報</a><a href="reports.html">研究</a><a href="contact.html">聯繫我們</a></nav><div class="nav-actions"><a class="lang-toggle">EN</a><a class="nav-cta" href="contact.html" data-en="Hong Kong Branch">香港分公司</a></div></div></header>
+  <main>
+    <section class="banner"><div class="shell">
+      <div class="eyebrow">ONLINE ASSESSMENT</div>
+      <h1 data-en="Non-listed ESG<br><span>online submission.</span>">非上市企業 ESG<br><span>在線填報。</span></h1>
+      <p class="copy" data-en="Fill in the core ESG indicators and we will prepare the next review step.">填入核心 ESG 指標，我們會據此安排下一步覆核。</p>
+    </div></section>
+    <section class="section"><div class="shell form-grid">
+      <div class="form-card">
+        <h3>企業資料</h3>
+        <div class="input-row">
+          <input class="input" placeholder="公司名稱">
+          <input class="input" placeholder="統一社會信用代碼 / 註冊編號">
+        </div>
+        <div class="input-row">
+          <input class="input" placeholder="聯絡人">
+          <input class="input" placeholder="電子郵件 / 電話">
+        </div>
+        <div class="input-row">
+          <select class="select"><option>行業類別</option><option>製造</option><option>能源</option><option>金融</option><option>服務</option><option>其他</option></select>
+          <select class="select"><option>企業規模</option><option>少於 50 人</option><option>50-200 人</option><option>200-1000 人</option><option>1000 人以上</option></select>
+        </div>
+        <textarea class="textarea" placeholder="簡述業務範圍、評級目的或特殊說明"></textarea>
+      </div>
+      <div class="form-card">
+        <h3>核心 ESG 指標</h3>
+        <div class="metric"><label>環境管理制度完善度</label><output>65</output></div>
+        <input class="range" type="range" min="0" max="100" value="65">
+        <div class="metric"><label>年度能源與碳排數據完整性</label><output>72</output></div>
+        <input class="range" type="range" min="0" max="100" value="72">
+        <div class="metric"><label>員工培訓與安全記錄</label><output>80</output></div>
+        <input class="range" type="range" min="0" max="100" value="80">
+        <div class="metric"><label>供應鏈管理與合規</label><output>58</output></div>
+        <input class="range" type="range" min="0" max="100" value="58">
+        <div class="metric"><label>董事會與治理結構</label><output>77</output></div>
+        <input class="range" type="range" min="0" max="100" value="77">
+        <div class="form-actions">
+          <a class="primary" href="mailto:hk@greenrank.com.cn?subject=非上市企業ESG在線填報" data-en="Submit assessment →">提交填報 →</a>
+          <a class="secondary" href="contact.html">轉到聯繫頁</a>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="shell footer-inner"><span class="footer-brand">萬綠信評 · 香港</span><span>© 2026 GreenRank Hong Kong. <a class="footer-link" href="https://www.greenrank.com.cn/" target="_blank" rel="noopener">www.greenrank.com.cn</a></span></div></footer>
+  <script src="assets/lang.js"></script>
+</body>
+</html>
